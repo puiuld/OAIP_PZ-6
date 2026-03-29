@@ -1,0 +1,7 @@
+C:\Users\Hi-tech\source\repos\PZ6\bin\Debug\PZ6.exe.config
+C:\Users\Hi-tech\source\repos\PZ6\bin\Debug\PZ6.exe
+C:\Users\Hi-tech\source\repos\PZ6\bin\Debug\PZ6.pdb
+C:\Users\Hi-tech\source\repos\PZ6\obj\Debug\PZ6.csproj.AssemblyReference.cache
+C:\Users\Hi-tech\source\repos\PZ6\obj\Debug\PZ6.csproj.CoreCompileInputs.cache
+C:\Users\Hi-tech\source\repos\PZ6\obj\Debug\PZ6.exe
+C:\Users\Hi-tech\source\repos\PZ6\obj\Debug\PZ6.pdb
